@@ -1,0 +1,6 @@
+{
+  "name": "BlockSync",
+  "description": "B2B construction material order, dispatch, driver delivery, and owner analytics platform for AAC blocks, solid concrete blocks, and fly ash bricks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
